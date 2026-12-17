@@ -6,9 +6,9 @@ I am learning cyber security and building practical security and AI projects. My
 
 ## Projects
 
-- **EarthWise AI** — [EarthWise-AI](https://github.com/Abbubakar-khan/EarthWise-AI)
-- **BugHunter Pro** — security tooling project
-- **ScamSentry** — [ScamSentry-Pakistan](https://github.com/Abbubakar-khan/ScamSentry-Pakistan)
+- **EarthWise AI** — [earthwise-ai](https://github.com/Abbubakar-khan/earthwise-ai)
+- **BugHunter Pro** — [Bug-Hunter-Pro-AI-Tool](https://github.com/Abbubakar-khan/Bug-Hunter-Pro-AI-Tool)
+- **ScamSentry** — scam awareness project
 
 ## CodeAlpha Cyber Security Internship
 
