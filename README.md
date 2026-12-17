@@ -1,16 +1,28 @@
-## Hi there 👋
+# Assalam-o-Alaikum, I am Muhammad Abbubakar
 
-<!--
-**Abbubakar-khan/Abbubakar-khan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cyber security learner | Founder of EarthWise AI | Rustam, Mardan, Pakistan
 
-Here are some ideas to get you started:
+I am learning cyber security and building practical security and AI projects. My work focuses on understanding how systems are attacked and defended, and on tools that help people stay safe online.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+- **EarthWise AI** — [EarthWise-AI](https://github.com/Abbubakar-khan/EarthWise-AI)
+- **BugHunter Pro** — security tooling project
+- **ScamSentry** — [ScamSentry-Pakistan](https://github.com/Abbubakar-khan/ScamSentry-Pakistan)
+
+## CodeAlpha Cyber Security Internship
+
+- [CodeAlpha_NetworkSniffer](https://github.com/Abbubakar-khan/CodeAlpha_NetworkSniffer) — network packet capture and analysis
+- [CodeAlpha_PhishingAwareness](https://github.com/Abbubakar-khan/CodeAlpha_PhishingAwareness) — phishing awareness training
+- [CodeAlpha_SecureCodingReview](https://github.com/Abbubakar-khan/CodeAlpha_SecureCodingReview) — secure coding review
+- [CodeAlpha_BasicFirewall](https://github.com/Abbubakar-khan/CodeAlpha_BasicFirewall) — basic firewall rules
+
+## Certificates
+
+Certificates are available in the [`certificates/`](certificates/) folder of this repository.
+
+## Currently learning
+
+- Cyber security fundamentals and network security
+- Secure coding and vulnerability awareness
+- Building AI-powered tools with EarthWise AI
