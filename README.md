@@ -19,7 +19,9 @@ I am learning cyber security and building practical security and AI projects. My
 
 ## Certificates
 
-Certificates are available in the [`certificates/`](certificates/) folder of this repository.
+- **OPSWAT Academy — Introduction to Critical Infrastructure Protection** (Dec 2026) — [certificate](certificates/OPSWAT-Introduction-to-CIP-Certificate.png) · [verify](https://learn.opswatacademy.com/certificate/pOXm52Sp9g)
+
+More certificates are available in the [`certificates/`](certificates/) folder of this repository.
 
 ## Currently learning
 
